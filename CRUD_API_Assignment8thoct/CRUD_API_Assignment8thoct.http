@@ -1,0 +1,6 @@
+@CRUD_API_Assignment8thoct_HostAddress = http://localhost:5035
+
+GET {{CRUD_API_Assignment8thoct_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
